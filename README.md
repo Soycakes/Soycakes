@@ -4,7 +4,7 @@ I go by online handler of Soycake!
 **Youtube Channel:** https://www.youtube.com/@soycake
 
 My specialties are
-### ✨Tool Development & DevOps & Game Systems
+### Tool Development & DevOps & Game Systems
 
 I like MinMaxing when it comes to anything, and for programming one of my highest priority is to always aim for a solid tool set up to make doing anything as simple and fast as possible!
 
@@ -14,7 +14,7 @@ Lately I've delved a lot into Claude Code & Google's Gemini and their new Antigr
 
 ---
 
-## ✨Skills Background
+## Skills Background
 
 | &nbsp; | &nbsp; |
 |---|---|
@@ -28,13 +28,13 @@ Lately I've delved a lot into Claude Code & Google's Gemini and their new Antigr
 
 ## Recently Active Projects (Private Repos)
 
-### ✨Slime Cake, Unity Puzzle Platformer
+### Slime Cake, Unity Puzzle Platformer
 Solo Indie Game Project
 * **Focus:** Tooling, Extensibility, & Agentic Workflows.
 * **Architecture:** ScriptableObject Level Registry and many in-game & in-engine editor tools to handle the designing process easy.
 * **CI/CD:** Automatic code quality pipelines using Gemini and Claude Code with Unity MCP integrations.
 
-### ✨Just The Boss Fights
+### Just The Boss Fights
 Lead Programmer & Combat Designer
 * **Focus:** Gameplay Systems & State Management.
 * **Architecture:** Modular state machine Boss AI using C# Coroutines to synchronize over 50 combat state patterns with millisecond accuracy.
