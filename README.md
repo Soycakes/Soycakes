@@ -7,10 +7,12 @@ I go by online handler of Soycake!
 My specialties are
 ### Tool Development & DevOps & Game Systems
 
-I like MinMaxing when it comes to anything, and for programming one of my highest priority is to always aim for a solid tool set up to make doing anything as simple and fast as possible!
-
-I specialize in building high performance gameplay systems, automated production pipelines.
-
+I like MinMaxing when it comes to anything, and for programming one of my highest priority is to always aim for a solid tool set up to make doing anything as simple and fast as possible!  
+  
+I'm a spreadsheet nerd, using it for many things from ingame calculation tools and to do various game data handling, balancing and more.  
+  
+I specialize in building high performance gameplay systems, automated production pipelines.  
+  
 Lately I've delved a lot into Claude Code & Google's Gemini and their new Antigravity 2 to develop various Agentic tools and usage into my projects, maximizing parallel agent usage, GitHub Actions code quality review with multiple agents, and more!
 
 ---
