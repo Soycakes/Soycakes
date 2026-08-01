@@ -1,7 +1,7 @@
 
 # Yo, I'm Hyung Min (Luke) Park!
 I go by online handler of Soycake!
-**Youtube Channel:** https://www.youtube.com/@soycake
+**Youtube Channel:** https://www.youtube.com/@soycake  
 **My Project Showcase Portfolio Repo:** https://github.com/Soycakes/Dev-Showcase
 
 My specialties are
