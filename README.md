@@ -1,8 +1,9 @@
 
 # Yo, I'm Hyung Min (Luke) Park!
 I go by online handler of Soycake!
+
+## **My Project Showcase Portfolio Repo:** https://github.com/Soycakes/Dev-Showcase
 **Youtube Channel:** https://www.youtube.com/@soycake  
-**My Project Showcase Portfolio Repo:** https://github.com/Soycakes/Dev-Showcase
 
 My specialties are
 ### Tool Development & DevOps & Game Systems
